@@ -1,0 +1,14 @@
+{
+  "title": "city 不 city 梗指南（智能体演示分镜）",
+  "goal": "记住 city 不 city = 高级感刻度尺",
+  "duration": 41,
+  "palette": {"yellow": "#FFD400", "black": "#111111", "red": "#E1251B", "blue": "#1A5BE0"},
+  "scenes": [
+    {"id": "s1", "start": 0, "duration": 3.5, "bg": "#FFD400", "hero": "city 不\ncity？", "accent": "这句话你一定刷到过", "caption": "city 不 city 啊？\n这句话你刷到过吗？", "narration": "city 不 city 啊？这句话你刷到过吗？", "icon": "none"},
+    {"id": "s2", "start": 3.5, "duration": 5.5, "bg": "#111111", "hero": "洋不洋气\n潮不潮流", "accent": "city 不 city = 高级感刻度尺", "caption": "说的是洋不洋气、潮不潮流\n用它来量高级感", "narration": "city 不 city，说的是洋不洋气、潮不潮流，用它来量高级感", "icon": "ruler"},
+    {"id": "s3", "start": 9, "duration": 9, "bg": "#E1251B", "hero": "2024\n「好 city 啊」", "accent": "博主保保熊问妹妹", "caption": "2024 年，博主保保熊问妹妹\n「上海 city 不 city 啊」\n一句「好 city 啊」爆红全网", "narration": "2024 年，博主保保熊问妹妹，上海 city 不 city 啊？一句好 city 啊爆红全网", "icon": "bubbles"},
+    {"id": "s4a", "start": 18, "duration": 7.5, "bg": "#1A5BE0", "hero": "这家咖啡店\n好 city 啊", "accent": "高级感 9 / 10", "caption": "这家咖啡店好 city 啊", "narration": "这家咖啡店好 city 啊", "icon": "coffee"},
+    {"id": "s4b", "start": 25.5, "duration": 7.5, "bg": "#1A5BE0", "hero": "这条街也\n太 city 了", "accent": "洋气时髦的场景都能套", "caption": "这条街也太 city 了\n洋气时髦的场景都能套", "narration": "这条街也太 city 了，洋气时髦的场景都能套", "icon": "street"},
+    {"id": "s5", "start": 33, "duration": 8, "bg": "#FFD400", "hero": "关注梗指南\n每天懂一个新梗", "accent": "每天懂一个新梗", "caption": "关注梗指南，每天懂一个新梗", "narration": "关注梗指南，每天懂一个新梗", "icon": "none"}
+  ]
+}

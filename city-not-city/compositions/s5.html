@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #FFD400;
+      overflow: hidden;
+      font-family: "NotoSC", sans-serif;
+    }
+    #s5-badge {
+      position: absolute;
+      left: 140px;
+      top: 420px;
+      width: 640px;
+      height: 112px;
+      background: #111111;
+      border-radius: 56px;
+    }
+    #s5-badge-inner {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 56px;
+      font-weight: 900;
+      color: #FFD400;
+    }
+    #s5-cta {
+      position: absolute;
+      left: 140px;
+      top: 610px;
+      width: 640px;
+      font-size: 84px;
+      font-weight: 900;
+      line-height: 1.24;
+      letter-spacing: -0.03em;
+      color: #111111;
+    }
+    #s5-line {
+      position: absolute;
+      left: 140px;
+      top: 910px;
+      width: 640px;
+      height: 20px;
+      background: #E1251B;
+    }
+    #s5-cap {
+      position: absolute;
+      left: 140px;
+      top: 1040px;
+      width: 640px;
+      background: #FFFFFF;
+      border: 6px solid #111111;
+      padding: 26px 28px;
+      font-size: 38px;
+      font-weight: 900;
+      color: #111111;
+    }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
+    <div id="s5-badge" class="clip" data-start="0" data-duration="8" data-track-index="1">
+      <div id="s5-badge-inner">每天懂一个新梗</div>
+    </div>
+    <div id="s5-cta" class="clip" data-start="0" data-duration="8" data-track-index="2">
+      <div id="s5-cta-inner">关注梗指南<br />每天懂一个新梗</div>
+    </div>
+    <div id="s5-line" class="clip" data-start="0" data-duration="8" data-track-index="3" data-layout-ignore>
+      <div id="s5-line-inner" style="width:100%;height:100%;background:#E1251B;"></div>
+    </div>
+    <div id="s5-cap" class="clip" data-start="0" data-duration="8" data-track-index="4">
+      <div id="s5-cap-inner">关注梗指南，每天懂一个新梗</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-badge-inner", { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 0);
+    tl.fromTo("#s5-cta-inner", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, 0.35);
+    tl.fromTo("#s5-line-inner", { scaleX: 1, transformOrigin: "right center" }, { scaleX: 0.18, duration: 0.4, ease: "power3.inOut" }, 0.7);
+    tl.fromTo("#s5-cap-inner", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.5);
+    tl.to("#s5-line-inner", { scaleX: 0.42, duration: 0.22, ease: "power2.out" }, 4.1);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>

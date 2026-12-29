@@ -1,0 +1,96 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #1A5BE0;
+      overflow: hidden;
+      font-family: "NotoSC", sans-serif;
+    }
+    #s4a-icon {
+      position: absolute;
+      left: 140px;
+      top: 360px;
+      width: 640px;
+      height: 310px;
+    }
+    #s4a-title {
+      position: absolute;
+      left: 140px;
+      top: 700px;
+      width: 640px;
+      font-size: 88px;
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+    #s4a-title em { font-style: normal; color: #FFD400; }
+    #s4a-ruler {
+      position: absolute;
+      left: 140px;
+      top: 940px;
+      width: 640px;
+      height: 86px;
+    }
+    #s4a-needle {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 12px;
+      height: 60px;
+      background: #FFD400;
+    }
+    #s4a-cap {
+      position: absolute;
+      left: 140px;
+      top: 1040px;
+      width: 640px;
+      background: #FFFFFF;
+      padding: 24px 28px;
+      font-size: 40px;
+      font-weight: 900;
+      color: #111111;
+    }
+  </style>
+  <div id="root" data-composition-id="s4a" data-width="1080" data-height="1920">
+    <div id="s4a-icon" class="clip" data-start="0" data-duration="7.5" data-track-index="1" data-layout-ignore>
+      <svg viewBox="0 0 768 310" width="640" height="310" xmlns="http://www.w3.org/2000/svg">
+        <rect x="170" y="120" width="340" height="160" rx="8" fill="#FFFFFF" />
+        <path d="M510 150 h60 a45 45 0 0 1 0 90 h-60" fill="none" stroke="#FFFFFF" stroke-width="26" />
+        <rect x="140" y="280" width="440" height="22" fill="#FFD400" />
+        <path d="M250 90 q-22 -30 0 -60 M340 90 q-22 -30 0 -60 M430 90 q-22 -30 0 -60" fill="none" stroke="#FFD400" stroke-width="14" stroke-linecap="round" />
+        <circle cx="340" cy="200" r="34" fill="#1A5BE0" />
+      </svg>
+    </div>
+    <div id="s4a-title" class="clip" data-start="0" data-duration="7.5" data-track-index="2">
+      <div id="s4a-title-inner">这家咖啡店<br /><em>好 city 啊</em></div>
+    </div>
+    <div id="s4a-ruler" class="clip" data-start="0" data-duration="7.5" data-track-index="3" data-layout-ignore>
+      <svg viewBox="0 0 768 86" width="640" height="86" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="62" x2="768" y2="62" stroke="#FFFFFF" stroke-width="6" />
+        <g stroke="#FFFFFF" stroke-width="5">
+          <line x1="0" y1="62" x2="0" y2="14" />
+          <line x1="153.6" y1="62" x2="153.6" y2="38" />
+          <line x1="307.2" y1="62" x2="307.2" y2="38" />
+          <line x1="460.8" y1="62" x2="460.8" y2="38" />
+          <line x1="614.4" y1="62" x2="614.4" y2="38" />
+          <line x1="768" y1="62" x2="768" y2="14" />
+        </g>
+      </svg>
+      <div id="s4a-needle"></div>
+    </div>
+    <div id="s4a-cap" class="clip" data-start="0" data-duration="7.5" data-track-index="4">
+      <div id="s4a-cap-inner">这家咖啡店好 city 啊</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s4a-icon", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
+    tl.fromTo("#s4a-title-inner", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.3, ease: "power4.out" }, 0.45);
+    tl.fromTo("#s4a-needle", { x: 0 }, { x: 576, duration: 0.6, ease: "power3.inOut" }, 1.5);
+    tl.fromTo("#s4a-cap-inner", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.35);
+    tl.fromTo("#s4a-needle", { scaleY: 1, transformOrigin: "top center" }, { scaleY: 1.25, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, 4.5);
+    window.__timelines["s4a"] = tl;
+  </script>
+</template>

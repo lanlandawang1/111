@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #1A5BE0;
+      overflow: hidden;
+      font-family: "NotoSC", sans-serif;
+    }
+    #s4b-icon {
+      position: absolute;
+      left: 140px;
+      top: 360px;
+      width: 640px;
+      height: 310px;
+    }
+    #s4b-title {
+      position: absolute;
+      left: 140px;
+      top: 700px;
+      width: 640px;
+      font-size: 88px;
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+    #s4b-title em { font-style: normal; color: #FFD400; }
+    #s4b-ruler {
+      position: absolute;
+      left: 140px;
+      top: 940px;
+      width: 640px;
+      height: 86px;
+    }
+    #s4b-needle {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 12px;
+      height: 60px;
+      background: #FFD400;
+    }
+    #s4b-cap {
+      position: absolute;
+      left: 140px;
+      top: 1040px;
+      width: 640px;
+      background: #FFFFFF;
+      padding: 22px 28px;
+      font-size: 36px;
+      font-weight: 900;
+      line-height: 1.42;
+      color: #111111;
+    }
+  </style>
+  <div id="root" data-composition-id="s4b" data-width="1080" data-height="1920">
+    <div id="s4b-icon" class="clip" data-start="0" data-duration="7.5" data-track-index="1" data-layout-ignore>
+      <svg viewBox="0 0 768 310" width="640" height="310" xmlns="http://www.w3.org/2000/svg">
+        <rect x="60" y="120" width="130" height="160" fill="#FFFFFF" />
+        <rect x="210" y="60" width="150" height="220" fill="#FFD400" />
+        <rect x="380" y="140" width="140" height="140" fill="#FFFFFF" />
+        <rect x="540" y="90" width="160" height="190" fill="#FFFFFF" />
+        <g fill="#1A5BE0">
+          <rect x="90" y="150" width="28" height="34" />
+          <rect x="135" y="150" width="28" height="34" />
+          <rect x="90" y="205" width="28" height="34" />
+          <rect x="135" y="205" width="28" height="34" />
+          <rect x="245" y="100" width="34" height="40" />
+          <rect x="300" y="100" width="34" height="40" />
+          <rect x="245" y="170" width="34" height="40" />
+          <rect x="300" y="170" width="34" height="40" />
+          <rect x="410" y="170" width="30" height="34" />
+          <rect x="462" y="170" width="30" height="34" />
+          <rect x="575" y="130" width="34" height="40" />
+          <rect x="635" y="130" width="34" height="40" />
+          <rect x="575" y="200" width="34" height="40" />
+          <rect x="635" y="200" width="34" height="40" />
+        </g>
+        <rect x="0" y="280" width="768" height="18" fill="#FFD400" />
+      </svg>
+    </div>
+    <div id="s4b-title" class="clip" data-start="0" data-duration="7.5" data-track-index="2">
+      <div id="s4b-title-inner">这条街也<br /><em>太 city 了</em></div>
+    </div>
+    <div id="s4b-ruler" class="clip" data-start="0" data-duration="7.5" data-track-index="3" data-layout-ignore>
+      <svg viewBox="0 0 768 86" width="640" height="86" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="62" x2="768" y2="62" stroke="#FFFFFF" stroke-width="6" />
+        <g stroke="#FFFFFF" stroke-width="5">
+          <line x1="0" y1="62" x2="0" y2="14" />
+          <line x1="153.6" y1="62" x2="153.6" y2="38" />
+          <line x1="307.2" y1="62" x2="307.2" y2="38" />
+          <line x1="460.8" y1="62" x2="460.8" y2="38" />
+          <line x1="614.4" y1="62" x2="614.4" y2="38" />
+          <line x1="768" y1="62" x2="768" y2="14" />
+        </g>
+      </svg>
+      <div id="s4b-needle"></div>
+    </div>
+    <div id="s4b-cap" class="clip" data-start="0" data-duration="7.5" data-track-index="4">
+      <div id="s4b-cap-inner">这条街也太 city 了<br />洋气时髦的场景都能套</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s4b-icon", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
+    tl.fromTo("#s4b-title-inner", { opacity: 0, x: -36 }, { opacity: 1, x: 0, duration: 0.3, ease: "power4.out" }, 0.45);
+    tl.fromTo("#s4b-needle", { x: 0 }, { x: 576, duration: 0.6, ease: "power3.inOut" }, 1.5);
+    tl.fromTo("#s4b-cap-inner", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.35);
+    tl.fromTo("#s4b-needle", { scaleY: 1, transformOrigin: "top center" }, { scaleY: 1.25, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, 4.5);
+    window.__timelines["s4b"] = tl;
+  </script>
+</template>
